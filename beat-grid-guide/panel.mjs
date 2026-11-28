@@ -451,10 +451,10 @@ export function createPanel(api, config, onChange, options = {}) {
           el('span', { class: 'bgg-about-label', text: 'GitHub' }),
           el('a', {
             class: 'bgg-about-value',
-            href: 'https://github.com/AWolfLUTS/RPEN--rpen-custom-beat-highlight',
+            href: 'https://github.com/AWolfLUTS/RPENmod-custom-beat-highlight',
             target: '_blank',
             rel: 'noopener noreferrer',
-            text: 'github.com/AWolfLUTS/RPEN--rpen-custom-beat-highlight',
+            text: 'github.com/AWolfLUTS/RPENmod-custom-beat-highlight',
           }),
           el('span', { class: 'bgg-about-label', text: '版本' }),
           el('span', { class: 'bgg-about-value', text: 'v' + (api.manifest?.version || '1.2.1') }),
