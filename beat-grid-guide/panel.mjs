@@ -457,7 +457,10 @@ export function createPanel(api, config, onChange, options = {}) {
             text: 'github.com/AWolfLUTS/RPENmod-custom-beat-highlight',
           }),
           el('span', { class: 'bgg-about-label', text: '版本' }),
-          el('span', { class: 'bgg-about-value', text: 'v' + (api.manifest?.version || '1.2.1') }),
+          el('span', { class: 'bgg-about-value', text: 'v' + (api.manifest?.version || '1.2.2') }),
+        ),
+        el('div', { class: 'bgg-reset-row' },
+          el('button', { class: 'bgg-add', text: '重看新手教程', onclick: () => showTutorial() }),
         ),
       ),
     );
