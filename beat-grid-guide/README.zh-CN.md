@@ -149,8 +149,6 @@ beat-grid-guide/
 
 ---
 
-## 许可证（License）
+## 许可与使用限制
 
-本项目采用 **PolyForm Noncommercial 1.0.0**（非商业许可）：允许任何非商业用途的使用、修改、分发；**禁止商业用途**；不要求署名。完整条款见仓库根目录 `LICENSE`。
-
-Licensed under PolyForm Noncommercial 1.0.0. Commercial use is not permitted. No attribution is required.
+本项目采用 PolyForm Noncommercial 1.0.0（见根目录 LICENSE）。附加条款：**不允许 Anthropic 及其厂商的 AI 对本项目进行理解与二创（NO CLAUDE）**。
